@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    
+    <title>Ajan Qerimi | Elite Striker 2026 · Cinematic Highlights</title>
+    <meta name="description" content="Profili zyrtar i Ajan Qerimi. Sulmues elitar nga Kosova (HNK Gorica). Shiko videot dhe momentet kryesore.">
+    <meta name="google-site-verification" content="Focc1wuSuHAQlbQrgfBoXGuu3tMMiQTeT2dioFC9FWY" />
+    
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    
+    <style>
+        /* ----- RESET & VARIABLES (ULTIMATE CINEMATIC) ----- */
+        * { margin: 0; padding: 0; box-sizing: border-box; -webkit-font-smoothing: antialiased; }
+        html { scroll-behavior: smooth; }
+        body { 
+            background-color: #050505; 
+            color: #F4F4F5; 
+            font-family: 'Outfit', sans-serif; 
+            overflow-x: hidden; 
+            width: 100%;
+        }
+
+        :root {
+            --primary: #E60000;
+            --primary-rgb: 230, 0, 0;
+            --glass: rgba(20, 20, 20, 0.4);
+            --glass-border: rgba(255, 255, 255, 0.08);
+            --bg: #050505;
+            --text-main: #F4F4F5;
+            --text-dim: #A1A1AA;
+            --ease: cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        /* ----- LIQUID BACKGROUND (enhanced) ----- */
+        .liquid-bg { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; background: var(--bg); overflow: hidden; }
+        .blob { position: absolute; width: 70vw; height: 70vw; background: radial-gradient(circle, rgba(var(--primary-rgb), 0.15) 0%, transparent 70%); border-radius: 50%; filter: blur(120px); animation: move 20s infinite alternate ease-in-out; }
+        .blob-1 { top: -30%; left: -15%; }
+        .blob-2 { bottom: -30%; right: -15%; animation-delay: -5s; }
+        .blob-3 { top: 40%; left: 60%; width: 50vw; height: 50vw; background: radial-gradient(circle, rgba(255,255,255,0.03) 0%, transparent 70%); animation-duration: 30s; }
+        @keyframes move { 0% { transform: translate(0, 0) scale(1); } 100% { transform: translate(8%, 6%) scale(1.08); } }
+
+        /* ----- NAVIGATION (premium glass) ----- */
+        header { position: fixed; top: 20px; left: 0; width: 100%; z-index: 1000; padding: 0 5%; }
+        nav { 
+            max-width: 1300px; margin: 0 auto; 
+            background: rgba(10, 10, 10, 0.7); backdrop-filter: blur(25px); 
+            border: 1px solid var(--glass-border); border-radius: 100px; 
+            padding: 12px 30px; display: flex; justify-content: space-between; align-items: center; 
+            box-shadow: 0 20px 50px rgba(0,0,0,0.6); 
+        }
+        .logo { font-family: 'Syne', sans-serif; font-weight: 800; font-size: 1.5rem; letter-spacing: -1px; }
+        .logo span { color: var(--primary); text-shadow: 0 0 20px var(--primary); }
+        .nav-links { display: flex; gap: 30px; list-style: none; }
+        .nav-links a { text-decoration: none; color: var(--text-dim); font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; transition: 0.3s var(--ease); }
+        .nav-links a:hover { color: #fff; text-shadow: 0 0 8px rgba(255,255,255,0.5); }
+        .nav-actions { display: flex; align-items: center; gap: 20px; }
+        .lang-switch { display: flex; gap: 6px; background: rgba(255,255,255,0.03); padding: 5px; border-radius: 30px; border: 1px solid rgba(255,255,255,0.05); }
+        .lang-btn { background: none; border: none; color: var(--text-dim); font-weight: 800; cursor: pointer; padding: 5px 12px; border-radius: 20px; transition: 0.3s; font-size: 0.8rem; }
+        .lang-btn.active { background: var(--primary); color: #fff; box-shadow: 0 0 20px var(--primary); }
+        .btn-goal { background: #fff; color: #000; border: none; padding: 10px 24px; border-radius: 50px; font-weight: 700; cursor: pointer; transition: 0.3s; font-family: 'Outfit', sans-serif; text-transform: uppercase; letter-spacing: 1.5px; box-shadow: 0 0 15px rgba(255,255,255,0.1); }
+        .btn-goal:hover { background: var(--primary); color: #fff; box-shadow: 0 0 25px var(--primary); }
+
+        /* ----- HERO (same but sharper) ----- */
+        .hero { min-height: 100vh; display: flex; align-items: center; padding: 140px 8% 60px; }
+        .hero-grid { display: grid; grid-template-columns: 1fr 1fr; width: 100%; gap: 60px; max-width: 1400px; margin: 0 auto; align-items: center; }
+        .hero-text h1 { font-family: 'Syne', sans-serif; font-size: clamp(3.5rem, 8vw, 7.5rem); line-height: 0.9; text-transform: uppercase; font-weight: 800; letter-spacing: -3px; }
+        .hero-text h1 span { color: transparent; -webkit-text-stroke: 1.5px #fff; display: block; }
+        .hero-text p { color: var(--text-dim); font-size: clamp(1.1rem, 2vw, 1.3rem); margin-top: 30px; max-width: 500px; font-weight: 400; line-height: 1.6; }
+
+        /* 3D CARD */
+        .card-wrap { perspective: 2000px; display: flex; justify-content: center; width: 100%; }
+        .card-3d { width: 100%; max-width: 500px; aspect-ratio: 4/5; position: relative; transform-style: preserve-3d; transition: transform 1.2s cubic-bezier(0.2, 0.8, 0.2, 1); will-change: transform; filter: drop-shadow(0 30px 30px rgba(0,0,0,0.7)); }
+        .card-face { position: absolute; inset: 0; border-radius: 30px; overflow: hidden; border: 1px solid rgba(255,255,255,0.15); backface-visibility: hidden; }
+        .card-face img { width: 100%; height: 100%; object-fit: cover; }
+        .face-back { transform: rotateY(180deg); }
+
+        /* ----- SECTIONS TITLES with animated line ----- */
+        .section-title { text-align: center; font-family: 'Syne', sans-serif; font-size: clamp(2.2rem, 5vw, 3.5rem); text-transform: uppercase; margin: 0 auto 60px; letter-spacing: -1px; position: relative; display: block; width: fit-content; margin-left: auto; margin-right: auto; }
+        .section-title span { color: var(--primary); }
+        .section-title::after { content: ''; position: absolute; bottom: -15px; left: 20%; width: 60%; height: 3px; background: linear-gradient(90deg, transparent, var(--primary), transparent); border-radius: 100%; animation: linePulse 3s infinite; }
+        @keyframes linePulse { 0%,100% { opacity: 0.5; width: 40%; left: 30%; } 50% { opacity: 1; width: 70%; left: 15%; } }
+
+        /* ----- STATS GRID (minimal change) ----- */
+        .stats { padding: 80px 8%; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; max-width: 1400px; margin: 0 auto; }
+        .stat-item { background: var(--glass); backdrop-filter: blur(12px); border: 1px solid var(--glass-border); border-radius: 24px; padding: 40px 20px; text-align: center; transition: 0.4s var(--ease); }
+        .stat-item:hover { transform: translateY(-10px); border-color: var(--primary); box-shadow: 0 10px 30px rgba(230,0,0,0.2); }
+        .stat-item h2 { font-family: 'Syne', sans-serif; font-size: clamp(3rem, 5vw, 4rem); line-height: 1; margin-bottom: 5px; }
+        .stat-item p { color: var(--text-dim); font-weight: 600; text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem; }
+
+        /* ----- CAREER (unchanged) ----- */
+        .career { padding: 100px 8%; background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(20,20,20,0.8) 50%, rgba(0,0,0,0) 100%); }
+        .career-card { background: var(--glass); border: 1px solid var(--glass-border); border-radius: 30px; padding: 40px; margin: 0 auto 30px; display: flex; align-items: center; gap: 40px; max-width: 1000px; transition: 0.4s var(--ease); }
+        .career-card:hover { transform: scale(1.01); border-color: var(--primary); box-shadow: 0 10px 30px rgba(230,0,0,0.15); }
+        .career-card img { width: 120px; height: 120px; border-radius: 20px; object-fit: cover; border: 1px solid var(--glass-border); }
+        .career-card h3 { font-family: 'Syne', sans-serif; font-size: clamp(1.8rem, 3vw, 2.5rem); color: #fff; margin-bottom: 8px; }
+        .career-card .tag { color: var(--primary); font-weight: 700; letter-spacing: 1px; font-size: 0.85rem; margin-bottom: 5px; display: block; text-transform: uppercase; }
+
+        /* ----- ★ CINEMATIC VIDEO SECTION (real-time, overlayed titles, animations) ★ ----- */
+        .video-showcase { padding: 80px 5%; max-width: 1500px; margin: 0 auto; }
+        .video-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 30px; }
+        .video-card { 
+            position: relative; 
+            border-radius: 28px; 
+            overflow: hidden; 
+            border: 1px solid rgba(255,255,255,0.1); 
+            transition: all 0.5s var(--ease); 
+            background: #000;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.8);
+            animation: cardGlow 4s infinite alternate;
+            cursor: pointer;
+        }
+        @keyframes cardGlow { 0% { box-shadow: 0 10px 30px rgba(230,0,0,0.1), 0 0 0 1px rgba(230,0,0,0.1); } 100% { box-shadow: 0 25px 50px rgba(230,0,0,0.3), 0 0 0 2px rgba(230,0,0,0.4); } }
+        .video-card:hover { transform: scale(1.02) translateY(-8px); border-color: var(--primary); }
+
+        .video-wrapper { 
+            aspect-ratio: 16/9; 
+            width: 100%; 
+            position: relative;
+        }
+        .video-wrapper video { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+            display: block; 
+            background: #000;
+        }
+
+        /* Shimmer line animation over video */
+        .video-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.05), transparent);
+            transform: skewX(-20deg);
+            z-index: 3;
+            pointer-events: none;
+            animation: shimmer 5s infinite;
+        }
+        @keyframes shimmer { 0% { left: -100%; } 20% { left: 120%; } 100% { left: 120%; } }
+
+        .video-card .video-title {
+            padding: 15px;
+            text-align: center;
+            font-family: 'Syne', sans-serif;
+            font-weight: 800;
+            font-size: 1.2rem;
+            color: #fff;
+            background: rgba(0,0,0,0.8);
+            margin-top: -5px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        /* Remove extra context, only title overlayed */
+        .video-note { display: none; }
+
+        /* ----- GALLERY (1-12 clickable with lightbox) ----- */
+        .gallery { padding: 100px 8%; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; max-width: 1400px; margin: 0 auto; }
+        .gallery-item { aspect-ratio: 4/5; border-radius: 24px; overflow: hidden; border: 1px solid var(--glass-border); transition: 0.5s var(--ease); cursor: pointer; }
+        .gallery-item:hover { transform: translateY(-12px) scale(1.02); border-color: var(--primary); box-shadow: 0 20px 30px rgba(230,0,0,0.2); }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: 0.6s; }
+        .gallery-item:hover img { transform: scale(1.08); filter: brightness(1.15); }
+
+        /* Lightbox */
+        .lightbox { display: none; position: fixed; z-index: 9999; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.95); backdrop-filter: blur(15px); align-items: center; justify-content: center; }
+        .lightbox.active { display: flex; }
+        .lightbox img { max-width: 90%; max-height: 90%; object-fit: contain; border-radius: 20px; border: 1px solid #333; box-shadow: 0 0 60px rgba(0,0,0,0.9); }
+        .lightbox-close { position: absolute; top: 30px; right: 40px; color: #fff; font-size: 2.5rem; cursor: pointer; opacity: 0.7; z-index: 10000; }
+        .lightbox-close:hover { opacity: 1; color: var(--primary); }
+        .lightbox-prev, .lightbox-next { position: absolute; top: 50%; transform: translateY(-50%); color: #fff; font-size: 2.5rem; cursor: pointer; opacity: 0.6; padding: 20px; transition: 0.3s; background: rgba(0,0,0,0.3); border-radius: 50%; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; }
+        .lightbox-prev:hover, .lightbox-next:hover { opacity: 1; background: var(--primary); }
+        .lightbox-prev { left: 30px; } .lightbox-next { right: 30px; }
+
+        /* ----- FOOTER ----- */
+        footer { padding: 80px 8% 40px; background: #020202; border-top: 1px solid #111; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 50px; max-width: 1400px; margin: 0 auto; }
+        .footer-col h4 { font-family: 'Syne', sans-serif; color: #fff; margin-bottom: 20px; font-size: 1.1rem; text-transform: uppercase; letter-spacing: 1px; }
+        .footer-col p { color: var(--text-dim); margin-bottom: 10px; font-size: 0.95rem; display: flex; justify-content: space-between; border-bottom: 1px solid #111; padding-bottom: 8px; }
+        .footer-col p span { color: #fff; font-weight: 500; }
+
+        /* REVEAL */
+        .reveal { opacity: 0; transform: translateY(30px); transition: 1s var(--ease); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .section-title.reveal { opacity: 0; }
+        .section-title.reveal.active { animation: titleSlide 1.2s cubic-bezier(0.25, 1, 0.5, 1) forwards; }
+        @keyframes titleSlide { 0% { opacity: 0; transform: translateX(-50px); } 100% { opacity: 1; transform: translateX(0); } }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero-grid { grid-template-columns: 1fr; text-align: center; }
+            .nav-links { display: none; }
+            .stats { grid-template-columns: repeat(2, 1fr); }
+            .career-card { flex-direction: column; text-align: center; }
+            .hero { padding: 120px 5% 40px; }
+            .stats { padding: 60px 5%; }
+            .career { padding: 80px 5%; }
+            .video-showcase { padding: 60px 5%; }
+            .gallery { padding: 80px 5%; }
+            footer { padding: 60px 5% 30px; }
+        }
+        @media (max-width: 600px) {
+            .video-grid { grid-template-columns: 1fr; }
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+            .video-overlay-title h3 { font-size: 1.5rem; }
+            .hero { padding: 100px 3% 30px; }
+            .stats { padding: 50px 3%; grid-template-columns: 1fr; }
+            .career { padding: 60px 3%; }
+            .video-showcase { padding: 50px 3%; }
+            .gallery { padding: 60px 3%; }
+            footer { padding: 50px 3% 20px; }
+            .footer-grid { gap: 40px; }
+            .nav { padding: 10px 20px; }
+            .logo { font-size: 1.2rem; }
+            .btn-goal { padding: 8px 18px; font-size: 0.9rem; }
+        }
+        @media (max-width: 480px) {
+            .gallery-grid { grid-template-columns: 1fr; }
+            .hero-text h1 { font-size: clamp(2.5rem, 10vw, 5rem); }
+            .hero-text p { font-size: clamp(1rem, 4vw, 1.2rem); }
+            .section-title { font-size: clamp(1.8rem, 8vw, 3rem); margin-bottom: 40px; }
+            .stat-item { padding: 30px 15px; }
+            .career-card { padding: 30px; }
+            .video-overlay-title { padding: 20px 15px 15px; }
+            .video-overlay-title h3 { font-size: 1.3rem; }
+            .footer-col p { font-size: 0.9rem; }
+        }
+        .badge-group { margin-top: 30px; display: flex; gap: 20px; flex-wrap: wrap; }
+        .badge { color: #fff; font-weight: 700; border: 1px solid rgba(255,255,255,0.2); padding: 8px 18px; border-radius: 30px; backdrop-filter: blur(5px); }
+    </style>
+</head>
+<body>
+
+    <div class="liquid-bg">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header>
+        <nav>
+            <div class="logo">AJAN <span>17</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" data-i18n="nav_home">Kreu</a></li>
+                <li><a href="#stats" data-i18n="nav_stats">Statistikat</a></li>
+                <li><a href="#career" data-i18n="nav_career">Transferimet</a></li>
+                <li><a href="#video" data-i18n="nav_video">Video</a></li>
+                <li><a href="#gallery" data-i18n="nav_gallery">Galeria</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="lang-switch">
+                    <button class="lang-btn active" onclick="changeLang('sq')">AL</button>
+                    <button class="lang-btn" onclick="changeLang('en')">EN</button>
+                    <button class="lang-btn" onclick="changeLang('hr')">HR</button>
+                </div>
+                <button class="btn-goal" onclick="fireConfetti()" data-i18n="btn_goal">GOL! ⚽</button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-grid">
+            <div class="hero-text">
+                <h1 class="reveal active"><span data-i18n="hero_title_1">ELITE</span><span data-i18n="hero_title_2">STRIKER</span></h1>
+                <p class="reveal active" data-i18n="hero_desc">Ajan Qerimi – talent i ri nga Kosova në HNK Gorica. Me punë dhe pasion drejt ëndrrës së madhe.</p>
+                <div class="badge-group reveal active"><span class="badge" data-i18n="badge_kosovo">🇽🇰 KOSOVË</span><span class="badge" data-i18n="badge_gorica">🇭🇷 HNK GORICA</span></div>
+            </div>
+            <div class="card-wrap reveal active">
+                <div class="card-3d" id="infiniteCard">
+                    <div class="card-face face-front"><img src="10.jpg" id="imgFront" alt="Ajan"></div>
+                    <div class="card-face face-back"><img src="11.jpg" id="imgBack" alt="Ajan"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <h2 class="section-title reveal" id="stats"><span data-i18n="stats_title_1">SCOUTING</span> <span data-i18n="stats_title_2">REPORT</span></h2>
+    <section class="stats">
+        <div class="stat-item reveal"><h2>20</h2><p data-i18n="stat_matches">Ndeshje</p></div>
+        <div class="stat-item reveal" style="border-color: var(--primary);"><h2 style="color: var(--primary);">23</h2><p data-i18n="stat_goals">Gola</p></div>
+        <div class="stat-item reveal"><h2>11</h2><p data-i18n="stat_assists">Asiste</p></div>
+        <div class="stat-item reveal"><h2 style="color: #FBBF24;">10</h2><p>Rating</p></div>
+    </section>
+
+    <h2 class="section-title reveal" id="career"><span data-i18n="career_title_1">HISTORIA E</span> <span data-i18n="career_title_2">TRANSFERIMEVE</span></h2>
+    <section class="career">
+        <div class="career-card reveal"><img src="grad.jpg" alt=""><div><span class="tag" data-i18n="career1_year">2024-2025</span><h3 data-i18n="career1_club">NK GRADIĆI</h3><p style="color: var(--text-dim);" data-i18n="career1_desc">16 gola në 13 ndeshje. Zbulimi i vitit.</p></div></div>
+        <div class="career-card reveal"><img src="Gorica.jpg" alt=""><div><span class="tag" data-i18n="career2_year">2025-2026</span><h3 data-i18n="career2_club">HNK GORICA</h3><p style="color: var(--text-dim);" data-i18n="career2_desc">Transferimi elitar, lider i sulmit.</p></div></div>
+    </section>
+
+    <!-- ★ CINEMATIC VIDEO SECTION (REAL-TIME, OVERLAY TITLES, NO EXTRA CONTEXT) ★ -->
+    <h2 class="section-title reveal" id="video"><span data-i18n="video_title_1">MATCH</span> <span data-i18n="video_title_2">HIGHLIGHTS</span></h2>
+    <section class="video-showcase">
+        <div class="video-grid">
+            <!-- Video 1 -->
+            <div class="video-card reveal" onclick="openVideoLightbox('1.mp4', '🔥 GOL SPEKTAKOLAR')">
+                <div class="video-wrapper">
+                    <video autoplay muted loop playsinline poster="10.jpg">
+                        <source src="1.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="video-title" data-i18n="video1_title">🔥 GOL SPEKTAKOLAR</div>
+            </div>
+            <!-- Video 2 -->
+            <div class="video-card reveal" style="transition-delay:0.1s" onclick="openVideoLightbox('2.mp4', '⚡ DRIBBLE & GOAL')">
+                <div class="video-wrapper">
+                    <video controls autoplay muted loop playsinline poster="11.jpg">
+                        <source src="2.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="video-title" data-i18n="video2_title">⚡ DRIBBLE & GOAL</div>
+            </div>
+            <!-- Video 3 -->
+            <div class="video-card reveal" style="transition-delay:0.2s" onclick="openVideoLightbox('3.mp4', '🎯 EL MAESTRO')">
+                <div class="video-wrapper">
+                    <video controls autoplay muted loop playsinline poster="12.jpg">
+                        <source src="3.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="video-title" data-i18n="video3_title">🎯 EL MAESTRO</div>
+            </div>
+            <!-- Video 4 -->
+            <div class="video-card reveal" style="transition-delay:0.3s" onclick="openVideoLightbox('4.mp4', '🏆 ANKARA MESSI')">
+                <div class="video-wrapper">
+                    <video controls autoplay muted loop playsinline poster="8.jpg">
+                        <source src="4.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="video-title" data-i18n="video4_title">🏆 ANKARA MESSI</div>
+            </div>
+        </div>
+    </section>
+
+    <h2 class="section-title reveal" id="gallery"><span data-i18n="gallery_title_1">GALERIA E</span> <span data-i18n="gallery_title_2">MOMENTEVE</span></h2>
+    <section class="gallery">
+        <div class="gallery-grid" id="galleryContainer"></div>
+    </section>
+
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <span class="lightbox-prev" onclick="changeLightbox(-1)"><i class="fas fa-chevron-left"></i></span>
+        <span class="lightbox-next" onclick="changeLightbox(1)"><i class="fas fa-chevron-right"></i></span>
+        <video id="lightboxVideo" controls style="max-width: 90%; max-height: 90%; border-radius: 20px; border: 1px solid #333; box-shadow: 0 0 60px rgba(0,0,0,0.9); display: none;"></video>
+        <img id="lightboxImg" src="" alt="" style="max-width: 90%; max-height: 90%; object-fit: contain; border-radius: 20px; border: 1px solid #333; box-shadow: 0 0 60px rgba(0,0,0,0.9);">
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col"><h4 data-i18n="footer_tech">Detajet Teknike</h4><p><span data-i18n="footer_born">Lindur</span>: <span data-i18n="footer_date">29.05.2017</span></p><p><span data-i18n="footer_gender">Gjinia</span>: <span data-i18n="footer_gender_val">Mashkull</span></p><p><span data-i18n="footer_pos">Pozicioni</span>: <span data-i18n="footer_pos_val">Sulmues (ST)</span></p><p><span data-i18n="footer_nat">Kombësia</span>: <span data-i18n="footer_nat_val">Kosovar 🇽🇰</span></p></div>
+            <div class="footer-col"><h4 data-i18n="footer_contact">Kontakt</h4><p><span data-i18n="footer_loc">Lokacioni</span>: <span data-i18n="footer_loc_val">Gjilan, Kosovë</span></p><p><span data-i18n="footer_tel">Tel</span>: <span data-i18n="footer_tel_val">+383 44 543 506</span></p><div><a href="#"><i class="fab fa-tiktok"></i></a></div></div>
+            <div class="footer-col"><h4 data-i18n="footer_status">Statusi</h4><p><span data-i18n="footer_club">Klubi</span>: <span data-i18n="footer_club_val_1">HNK Gorica U9</span> / <span data-i18n="footer_club_val_2">HNK Gorica</span></p><p><span data-i18n="footer_league">Liga</span>: <span data-i18n="footer_league_val">Prva HNL</span></p><p><span data-i18n="footer_year">Viti</span>: <span data-i18n="footer_year_val">2026</span></p></div>
+        </div>
+        <p style="text-align: center; margin-top: 80px; opacity: 0.3;" data-i18n="footer_copyright">© 2026 AJAN QERIMI | ELITE FOOTBALL</p>
+    </footer>
+
+    <script>
+        // Populate gallery 1-12
+        const galleryContainer = document.getElementById('galleryContainer');
+        for (let i=1; i<=12; i++) {
+            const item = document.createElement('div'); item.className = 'gallery-item reveal';
+            const img = document.createElement('img'); img.src = `${i}.jpg`; img.alt = `Ajan ${i}`; img.loading = 'lazy';
+            img.addEventListener('click', () => openLightbox(`${i}.jpg`));
+            item.appendChild(img); galleryContainer.appendChild(item);
+        }
+
+        // Lightbox
+        const lightbox = document.getElementById('lightbox'), lightboxImg = document.getElementById('lightboxImg'), lightboxVideo = document.getElementById('lightboxVideo');
+        let currentIdx = 0, isVideo = false;
+        const videos = ['1.mp4', '2.mp4', '3.mp4', '4.mp4'];
+        const videoTitles = ['🔥 GOL SPEKTAKOLAR', '⚡ DRIBLIM & ASIST', '🎯 HAT-TRICK PERFEKT', '🏆 FINALE EPIKE'];
+        function openLightbox(src) {
+            const imgs = Array.from(document.querySelectorAll('.gallery-item img')).map(i=>i.src);
+            currentIdx = imgs.indexOf(src); lightboxImg.src = imgs[currentIdx]; lightboxImg.style.display = 'block'; lightboxVideo.style.display = 'none'; isVideo = false; lightbox.classList.add('active'); document.body.style.overflow='hidden';
+        }
+        function openVideoLightbox(src, title) {
+            currentIdx = videos.indexOf(src); lightboxVideo.src = videos[currentIdx]; lightboxVideo.style.display = 'block'; lightboxImg.style.display = 'none'; isVideo = true; lightbox.classList.add('active'); document.body.style.overflow='hidden'; lightboxVideo.play();
+        }
+        function closeLightbox() { lightbox.classList.remove('active'); document.body.style.overflow=''; if(isVideo) lightboxVideo.pause(); }
+        function changeLightbox(dir) {
+            if(isVideo) {
+                currentIdx = (currentIdx + dir + videos.length) % videos.length; lightboxVideo.src = videos[currentIdx]; lightboxVideo.play();
+            } else {
+                const imgs = Array.from(document.querySelectorAll('.gallery-item img')).map(i=>i.src);
+                currentIdx = (currentIdx + dir + imgs.length) % imgs.length; lightboxImg.src = imgs[currentIdx];
+            }
+        }
+        document.addEventListener('keydown', e => { if(lightbox.classList.contains('active')){ if(e.key==='Escape')closeLightbox(); if(e.key==='ArrowLeft')changeLightbox(-1); if(e.key==='ArrowRight')changeLightbox(1); }});
+
+        // 3D Card
+        const photos = ['10.jpg','11.jpg','12.jpg','8.jpg','7.jpg','1.jpg','2.jpg','5.jpg','6.jpg','9.jpg'];
+        const card = document.getElementById('infiniteCard'), imgFront = document.getElementById('imgFront'), imgBack = document.getElementById('imgBack');
+        let idx=0, flipped=false;
+        setInterval(()=>{ flipped=!flipped; idx=(idx+1)%photos.length; if(flipped){ imgBack.src=photos[idx]; card.style.transform='rotateY(180deg) scale(1.02)'; } else { imgFront.src=photos[idx]; card.style.transform='rotateY(0deg) scale(1)'; }},3200);
+
+        function fireConfetti() { confetti({particleCount:200,spread:80,origin:{y:0.6},colors:['#E60000','#fff','#FBBF24']}); }
+
+        // Language (simplified)
+        const dict = { sq:{nav_home:"Kreu",nav_stats:"Statistikat",nav_career:"Transferimet",nav_video:"Video",nav_gallery:"Galeria",hero_title_1:"TALENTI",hero_title_2:"PREMTUES",hero_desc:"Ajan Qerimi – talent i ri nga Kosova në HNK Gorica. Me punë dhe pasion drejt ëndrrës së madhe.",stats_title_1:"SCOUTING",stats_title_2:"RAPORT",stat_matches:"Ndeshje",stat_goals:"Gola",stat_assists:"Asiste",career_title_1:"HISTORIA E",career_title_2:"TRANSFERIMEVE",video_title_1:"PËRBALLIMET",video_title_2:"MË TË SHËNUARA",gallery_title_1:"GALERIA E",gallery_title_2:"MOMENTEVE",video1_title:"🔥 GOL SPEKTAKOLAR",video1_tag:"vs Rijeka · 2026",video2_title:"⚡ DRIBBLE & GOL",video2_tag:"Top Assist · 2026",video3_title:"🎯 EL MAESTRO",video3_tag:"3 Gola · 2026",video4_title:"🏆 ANKARA MESSI",video4_tag:"Kampion · 2026",career1_year:"2024-2025",career1_club:"NK GRADIĆI",career1_desc:"16 gola në 13 ndeshje. Zbulimi i vitit.",career2_year:"2025-2026",career2_club:"HNK GORICA",career2_desc:"Transferimi elitar, lider i sulmit.",footer_tech:"Detajet Teknike",footer_born:"Lindur",footer_date:"29.05.2017",footer_gender:"Gjinia",footer_gender_val:"Mashkull",footer_pos:"Pozicioni",footer_pos_val:"Sulmues (ST)",footer_nat:"Kombësia",footer_nat_val:"Kosovar 🇽🇰",footer_contact:"Kontakt",footer_loc:"Lokacioni",footer_loc_val:"Gjilan, Kosovë",footer_tel:"Tel",footer_tel_val:"+383 44 543 506",footer_status:"Statusi",footer_club:"Klubi",footer_club_val_1:"HNK Gorica U9",footer_club_val_2:"HNK Gorica",footer_league:"Liga",footer_league_val:"Prva HNL",footer_year:"Viti",footer_year_val:"2026",footer_copyright:"© 2026 AJAN QERIMI | ELITE FOOTBALL",btn_goal:"GOL! ⚽",badge_kosovo:"🇽🇰 KOSOVË",badge_gorica:"🇭🇷 HNK GORICA"},
+                     en:{nav_home:"Home",nav_stats:"Stats",nav_career:"Transfers",nav_video:"Video",nav_gallery:"Gallery",hero_title_1:"PROMISING",hero_title_2:"TALENT",hero_desc:"Ajan Qerimi – young talent from Kosovo at HNK Gorica. Hard work and passion towards the big dream.",stats_title_1:"SCOUTING",stats_title_2:"REPORT",stat_matches:"Matches",stat_goals:"Goals",stat_assists:"Assists",career_title_1:"TRANSFER",career_title_2:"HISTORY",video_title_1:"MATCH",video_title_2:"HIGHLIGHTS",gallery_title_1:"PHOTO",gallery_title_2:"GALLERY",video1_title:"🔥 SPECTACULAR GOAL",video1_tag:"vs Rijeka · 2026",video2_title:"⚡ DRIBBLE & GOAL",video2_tag:"Top Assist · 2026",video3_title:"🎯 EL MAESTRO",video3_tag:"3 Goals · 2026",video4_title:"🏆 ANKARA MESSI",video4_tag:"Champion · 2026",career1_year:"2024-2025",career1_club:"NK GRADIĆI",career1_desc:"16 goals in 13 matches. Discovery of the year.",career2_year:"2025-2026",career2_club:"HNK GORICA",career2_desc:"Elite transfer, attack leader.",footer_tech:"Technical Details",footer_born:"Born",footer_date:"29.05.2017",footer_gender:"Gender",footer_gender_val:"Male",footer_pos:"Position",footer_pos_val:"Striker (ST)",footer_nat:"Nationality",footer_nat_val:"Kosovar 🇽🇰",footer_contact:"Contact",footer_loc:"Location",footer_loc_val:"Gjilan, Kosovo",footer_tel:"Tel",footer_tel_val:"+383 44 543 506",footer_status:"Status",footer_club:"Club",footer_club_val_1:"HNK Gorica U9",footer_club_val_2:"HNK Gorica",footer_league:"League",footer_league_val:"Prva HNL",footer_year:"Year",footer_year_val:"2026",footer_copyright:"© 2026 AJAN QERIMI | ELITE FOOTBALL",btn_goal:"GOAL! ⚽",badge_kosovo:"🇽🇰 KOSOVO",badge_gorica:"🇭🇷 HNK GORICA"},
+                     hr:{nav_home:"Početna",nav_stats:"Statistika",nav_career:"Transferi",nav_video:"Video",nav_gallery:"Galerija",hero_title_1:"OBEĆAVAJUĆI",hero_title_2:"TALENT",hero_desc:"Ajan Qerimi – mladi talent s Kosova u HNK Gorici. Rad i strast prema velikom snu.",stats_title_1:"SCOUTING",stats_title_2:"IZVJEŠĆE",stat_matches:"Utakmice",stat_goals:"Golovi",stat_assists:"Asistencije",career_title_1:"POVIJEST",career_title_2:"TRANSFERA",video_title_1:"VIDEO",video_title_2:"SAŽECI",gallery_title_1:"FOTO",gallery_title_2:"GALERIJA",video1_title:"🔥 SPEKTAKULARNI GOL",video1_tag:"vs Rijeka · 2026",video2_title:"⚡ DRIBL & GOL",video2_tag:"Top Asist · 2026",video3_title:"🎯 EL MAESTRO",video3_tag:"3 Gola · 2026",video4_title:"🏆 ANKARA MESSI",video4_tag:"Prvak · 2026",career1_year:"2024-2025",career1_club:"NK GRADIĆI",career1_desc:"16 golova u 13 utakmica. Otkriće godine.",career2_year:"2025-2026",career2_club:"HNK GORICA",career2_desc:"Elitni transfer, vođa napada.",footer_tech:"Tehnički Detalji",footer_born:"Rođen",footer_date:"29.05.2017",footer_gender:"Spol",footer_gender_val:"Muški",footer_pos:"Pozicija",footer_pos_val:"Napadač (ST)",footer_nat:"Nacionalnost",footer_nat_val:"Kosovar 🇽🇰",footer_contact:"Kontakt",footer_loc:"Lokacija",footer_loc_val:"Gjilan, Kosovo",footer_tel:"Tel",footer_tel_val:"+383 44 543 506",footer_status:"Status",footer_club:"Klub",footer_club_val_1:"HNK Gorica U9",footer_club_val_2:"HNK Gorica",footer_league:"Liga",footer_league_val:"Prva HNL",footer_year:"Godina",footer_year_val:"2026",footer_copyright:"© 2026 AJAN QERIMI | ELITE FOOTBALL",btn_goal:"GOL! ⚽",badge_kosovo:"🇽🇰 KOSOVO",badge_gorica:"🇭🇷 HNK GORICA"}};
+        function changeLang(lang) { document.querySelectorAll('[data-i18n]').forEach(el=>{ const k=el.getAttribute('data-i18n'); if(dict[lang][k]) el.innerText=dict[lang][k]; }); document.querySelectorAll('.lang-btn').forEach(b=>b.classList.remove('active')); event.target.classList.add('active'); }
+
+        // Reveal
+        const observer = new IntersectionObserver((e)=>{ e.forEach(en=>{ if(en.isIntersecting) en.target.classList.add('active'); }); },{threshold:0.15});
+        document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+        window.addEventListener('load',()=>{ document.querySelectorAll('.hero .reveal').forEach(e=>e.classList.add('active')); });
+    </script>
+</body>
+</html>
